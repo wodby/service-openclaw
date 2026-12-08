@@ -19,7 +19,7 @@ configuration for OpenClaw.
 | --- | --- |
 | Service name | `openclaw` |
 | Type | Application service |
-| Versions | `2026` by default |
+| Versions | `latest` by default (rolling OpenClaw release) |
 | Workloads | `main` (StatefulSet), primary |
 | Containers | `openclaw` using `wodby/openclaw` |
 | Endpoints | `openclaw`: HTTP 18789 (main) |
