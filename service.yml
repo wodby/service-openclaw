@@ -5,8 +5,8 @@ title: OpenClaw
 guidance: GUIDANCE.md
 options:
 - version: latest
-  tag: 2026-r39
-  digest: sha256:95c7d7d004e1acb42ab903ae9c3e58f4cae319cad390da9daf8ca94332c25d73
+  tag: 2026-r40
+  digest: sha256:4539bd5164f5dd85cc0457fa979e68ff928198dc932ddfbb6a50726b74f8b412
   default: true
 labels:
 - openclaw
